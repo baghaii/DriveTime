@@ -12,4 +12,33 @@
         <item quantity="one">%d minute</item>
         <item quantity="other">%d minutes</item>
     </plurals>
+    <string name="print_logs">Print logs to PDF</string>
+    <string name="print_job_name">DriveTime Logs</string>
+    <string name="print_report_title">DriveTime Log Report</string>
+    <string name="print_generated_on">Printed on %1$s</string>
+    <string name="print_total_day_hours">Total Day Hours</string>
+    <string name="print_total_night_hours">Total Night Hours</string>
+    <string name="print_total_combined_hours">Total (%1$d logs)</string>
+    <string name="print_hours_value">%1$s hrs</string>
+    <string name="print_col_date">Date</string>
+    <string name="print_col_day">Day</string>
+    <string name="print_col_night">Night</string>
+    <string name="print_col_comments">Comments</string>
+    <string name="print_page_number">Page %1$d of %2$d</string>
+    <string name="print_error_layout_missing">Unable to prepare print layout</string>
+    <string name="print_error_write_failed">Failed to write PDF document</string>
+    <string name="print_unavailable">Printing is not available on this device</string>
+    <string name="drive_log_detail_title">Drive Log Detail</string>
+    <string name="back">Back</string>
+    <string name="delete_drive_log">Delete Drive Log</string>
+    <string name="delete_confirm_title">Delete drive log?</string>
+    <string name="delete_confirm_message">This drive log entry will be permanently removed.</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="day_driving">Day Driving</string>
+    <string name="night_driving">Night Driving</string>
+    <string name="comments_label">Comments</string>
+    <string name="no_comments">No comments added</string>
+    <string name="no_time_logged">None</string>
+    <string name="total_duration">Total: %1$s</string>
 </resources>
