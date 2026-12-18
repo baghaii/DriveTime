@@ -6,8 +6,14 @@ platform :android do
   desc "captioned marketing set (into fastlane/metadata/android-play) for Play Store upload."
   lane :screenshots do
     gradle(task: "assembleFossDebug assembleFossDebugAndroidTest")
-    capture_android_screenshots
-    gradle(task: ":tools:screenshot-composer:run")
+    capture_android_screenshots(
+        app_package_name: "com.sepidehmiller.drivetime",
+        app_apk_path: "app/build/outputs/apk/foss/debug/app-foss-debug.apk",
+        tests_apk_path: "app/build/outputs/apk/androidTest/foss/debug/app-foss-debug-androidTest.apk",
+        reinstall_app: "true",
+        clear_previous_screenshots: "true",
+        use_timestamp_suffix: "false"
+      )
   end
 
   desc "Build the Play release AAB and upload it plus store listing metadata to Google Play"

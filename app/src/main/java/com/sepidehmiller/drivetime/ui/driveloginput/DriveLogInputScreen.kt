@@ -41,7 +41,10 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.ColorFilter
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.testTagsAsResourceId
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.core.text.isDigitsOnly
@@ -59,7 +62,7 @@ fun DriveLogInputScreen(
     closeAction: () -> Unit
 ) {
     Scaffold(
-        modifier = Modifier.fillMaxSize(),
+        modifier = Modifier.fillMaxSize().semantics { testTagsAsResourceId = true},
         topBar = {
             TopAppBar(
                 navigationIcon = {
@@ -153,11 +156,13 @@ fun DriveLogInputScreen(
                     state = dayTimeHoursTextFieldState,
                     label = "Hours",
                     modifier = Modifier.weight(1f)
+                        .testTag("day_hours")
                 )
                 NumericTextField(
                     state = dayTimeMinutesTextFieldState,
                     label = "Minutes",
                     modifier = Modifier.weight(1f)
+                        .testTag("day_minutes")
                 )
             }
             Spacer(modifier = Modifier.height(20.dp))
@@ -183,11 +188,13 @@ fun DriveLogInputScreen(
                     state = nightTimeHoursTextFieldState,
                     label = "Hours",
                     modifier = Modifier.weight(1f)
+                        .testTag("night_hours")
                 )
                 NumericTextField(
                     state = nightTimeMinutesTextFieldState,
                     label = "Minutes",
                     modifier = Modifier.weight(1f)
+                        .testTag("night_minutes")
                 )
             }
             Spacer(modifier = Modifier.height(20.dp))
