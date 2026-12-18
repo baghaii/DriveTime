@@ -28,7 +28,8 @@ class ScreenshotInstrumentedTest {
         uiAutomator {
             device.activeWindow().waitForStable()
             Screengrab.screenshot("main_screen_empty")
-            onElement { textAsString() == "GO" }.click()
+            val goButton = device.findObject(By.res("go_button"))
+            goButton.click()
 
             device.activeWindow().waitForStable()
             Screengrab.screenshot("input_screen")
