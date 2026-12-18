@@ -28,6 +28,9 @@ class ScreenshotInstrumentedTest {
         uiAutomator {
             device.activeWindow().waitForStable()
             Screengrab.screenshot("main_screen_empty")
+            val out = java.io.ByteArrayOutputStream()
+            device.dumpWindowHierarchy(out)
+            android.util.Log.d("UIDUMP", out.toString())
             val goButton = device.findObject(By.res("go_button"))
             goButton.click()
 
