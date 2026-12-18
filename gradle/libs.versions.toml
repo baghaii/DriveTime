@@ -13,9 +13,13 @@ hilt = "2.60.1"
 ksp = "2.3.10"
 kotlin = "2.2.10"
 room = "3.0.2"
+screengrab = "2.1.1"
 composeBom = "2026.02.01"
 kotlinxCoroutinesTest = "1.11.0"
 turbine = "1.2.1"
+uiAutomator = "2.4.1"
+testRules = "1.7.0"
+testRunner = "1.7.0"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -39,10 +43,14 @@ androidx-hilt-navigation-compose = { group = "androidx.hilt", name = "hilt-navig
 androidx-navigation-compose = { group = "androidx.navigation", name = "navigation-compose", version.ref = "navVersion"}
 androidx-room-runtime = { group = "androidx.room3", name = "room3-runtime", version.ref = "room" }
 androidx-room-compiler = { group = "androidx.room3", name = "room3-compiler", version.ref = "room" }
+androidx-test-rules = { group = "androidx.test", name = "rules", version.ref = "testRules"}
+androidx-test-runner = { group = "androidx.test", name = "runner", version.ref = "testRunner"  }
+androidx-uiautomator = { group = "androidx.test.uiautomator", name = "uiautomator", version.ref = "uiAutomator"}
 hilt-android = { group = "com.google.dagger", name = "hilt-android", version.ref = "hilt" }
 hilt-compiler = { group = "com.google.dagger", name = "hilt-compiler", version.ref = "hilt" }
 mockk = { group = "io.mockk", name = "mockk", version.ref = "mockkVer" }
 kotlinx-coroutines-test = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-test", version.ref = "kotlinxCoroutinesTest" }
+fastlane-screengrab = { group = "tools.fastlane", name = "screengrab", version.ref = "screengrab"}
 turbine = { group = "app.cash.turbine", name = "turbine", version.ref = "turbine" }
 
 [plugins]
